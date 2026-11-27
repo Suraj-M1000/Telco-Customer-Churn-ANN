@@ -1,0 +1,13 @@
+{
+    "threshold": 0.3,
+    "selected_features": [
+        "tenure",
+        "MonthlyCharges",
+        "TotalCharges",
+        "OnlineSecurity_No",
+        "TechSupport_No",
+        "Contract_Month-to-month"
+    ],
+    "model_type": "ANN",
+    "input_features": 6
+}

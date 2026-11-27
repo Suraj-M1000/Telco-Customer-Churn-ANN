@@ -1,0 +1,14 @@
+# Core dependencies
+numpy==2.5.5
+pandas==3.1.1
+matplotlib
+
+# Machine Learning
+scikit-learn==1.9.1
+
+# Deep Learning
+tensorflow==2.21.0
+
+# Artifact loading
+joblib==1.6.0
+json
